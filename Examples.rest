@@ -6,6 +6,7 @@ Redfish changes the linking between resources, for example  “**href**” is re
 
 The following examples can all be used as guidance for `managing iLO using iLO RESTful API <https://support.hpe.com/hpsc/doc/public/display?docId=c04423967>`_.
 
+These examples use `_restobject.py <https://github.com/HewlettPackard/python-ilorest-library/blob/v2.5.2/examples/Rest/_restobject.py>`_ and `_redfishobject.py <https://github.com/HewlettPackard/python-ilorest-library/blob/v2.5.2/examples/Redfish/_redfishobject.py>`_, simple example clients for Rest/Redfish, to complete their operations. In order for the examples to run properly these files need to be placed in the same directory as the examples you are running.
 
 Examples
 ========
