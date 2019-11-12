@@ -7,7 +7,7 @@ Make sure that ilorest library is imported.
 
 .. code-block:: python
 
- import ilorest
+ import redfish
 
 ..
 
@@ -16,12 +16,12 @@ The very first thing that needs to be done for a restful request is to create a 
 Create a Redfish Object
 -----------------------
 
-A Redfish Rest object instance  is created by calling the  **redfish_client** method of the imported **ilorest** library. The **redfish_client** method returns an instance of the Redfish RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/redfish/v1**') and other optional arguments.
+A Redfish Rest object instance  is created by calling the  **redfish_client** method of the imported **redfish** library. The **redfish_client** method returns an instance of the Redfish RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/redfish/v1**') and other optional arguments.
 
 
 .. code-block:: python
 
-   REST_OBJ = ilorest.redfish_client(base_url=host,username=login_account, 
+   REST_OBJ = redfish.redfish_client(base_url=host,username=login_account, 
                                    password=login_password, default_prefix='/redfish/v1')
 ::
 
@@ -32,11 +32,11 @@ A Redfish Rest object instance  is created by calling the  **redfish_client** me
 Create a Rest Object
 ---------------------
 
-A Rest object instance is created by calling the **rest_client** method of the imported **ilorest** library. The **rest_client** method returns an instance of the RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/rest/v1**') and other optional arguments.
+A Rest object instance is created by calling the **rest_client** method of the imported **redfish** library. The **rest_client** method returns an instance of the RESTful client and takes as parameters iLO hostname/ ip address, user name, password, default rest prefix ('**/rest/v1**') and other optional arguments.
 
 .. code-block:: python
 
-   REST_OBJ = ilorest.rest_client(base_url=host,username=login_account,
+   REST_OBJ = redfish.rest_client(base_url=host,username=login_account,
                                 password=login_password, default_prefix='/rest/v1')
 
 
