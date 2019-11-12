@@ -4,19 +4,19 @@ Local machine iLO restful operation
 Requirements
 -----------------------
 * You must be running on a server with iLO and the latest iLO drivers from the SPP.
-* You will need the download the iLOrest Chif DLL/SO for your corresponding operating system: `windows <https://downloads.hpe.com/pub/softlib2/software1/pubsw-windows/p1463761240/v124097/ilorest_chif.dll>`_ / `linux <https://downloads.hpe.com/pub/softlib2/software1/pubsw-linux/p1093353304/v124098/ilorest_chif.so>`_.
+* You will need the download the iLOrest Chif DLL/SO for your corresponding operating system: https://github.com/HewlettPackard/python-ilorest-library#inband-communication
 
-Restful operation on local HPE server uses the HpBlob interface. Instead of HTTP, blobstore is used for the transportation. The HPE python iLO Restful libarary provides support for both remote (HTTP) and in-band (blobstore) iLO Restful communication using HTTP and blobstore respectively.
+Instead of HTTPS, CHIF is used for the transportation. The HPE python iLO Restful library provides support for both remote (HTTPS) and in-band (CHIF).
  
 Make sure that ilorest library is imported.
 
 .. code-block:: python
 
-  import ilorest
+  import redfish
 
 ::
 
-Creation of local rest/redfish objects are same as remote rest/redfish object creation with the exception of the local hostname been **'blobstore://.'**. Once the object is created with proper hostname, the iLO Restful API provides the built-in support of performing RESTful requests on local machine iLO.
+Creation of local rest/redfish objects are same as remote rest/redfish object creation with the exception of the local hostname being **'blobstore://.'**. Once the object is created with proper hostname, the iLO Restful API provides the built-in support of performing RESTful requests on local machine iLO.
 
 Create a Redfish Object
 -----------------------
@@ -26,7 +26,7 @@ A Redfish Rest object instance  is created by calling the  **redfish_client** me
 
 .. code-block:: python
 
-   REST_OBJ = ilorest.redfish_client(base_url=host,username=login_account, 
+   REST_OBJ = redfish.redfish_client(base_url=host,username=login_account, 
                                    password=login_password, default_prefix='/redfish/v1')
 ::
 
@@ -41,7 +41,7 @@ A Rest object instance is created by calling the **rest_client** method of the i
 
 .. code-block:: python
 
-   REST_OBJ = ilorest.rest_client(base_url=host,username=login_account,
+   REST_OBJ = redfish.rest_client(base_url=host,username=login_account,
                                 password=login_password, default_prefix='/rest/v1')
 
 
@@ -65,7 +65,7 @@ Please remember to call  **logout** method once the session is completed.
 Perform first Restful API operation
 -----------------------------------
 
-This is a very simple request example that shows the basic libraries involved and how to properly form the request. The following example performs a GET operation on the systems resource (/rest/v1/systems/1) using the HPE Restful API for iLO. It does a blobstore GET request on the iLO and returns a HTTP style response.
+This is a very simple request example that shows the basic libraries involved and how to properly form the request. The following example performs a GET operation on the systems resource (/rest/v1/systems/1) using the HPE Restful API for iLO. It does a GET request on the iLO and returns a HTTP style response.
 
 
 After creating a Redfish/Rest object as mentioned above in `Create a Rest Object`_ section followed by a login session. 
