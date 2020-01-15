@@ -1,3 +1,10 @@
+⚠️⚠️Notice⚠️⚠️
+================
+As of release 3.0 our documentation is now available at: 
+https://hewlettpackard.github.io/python-ilorest-library/
+
+Information here may be outdated or incorrect.
+
 Python iLO RESTful Library
 ===============
 
