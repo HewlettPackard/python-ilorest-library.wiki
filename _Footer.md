@@ -1,0 +1,1 @@
+Delete user by user ID to get better response or avoid error.
