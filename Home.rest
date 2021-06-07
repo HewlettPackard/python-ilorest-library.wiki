@@ -1,14 +1,14 @@
 ⚠️⚠️Notice⚠️⚠️
 ================
-As of release 3.0 our documentation is now available at: 
+As of release 3.0 onwards, our documentation is now available at: 
 https://hewlettpackard.github.io/python-ilorest-library/
 
 Information here may be outdated or incorrect.
 
 Python iLO RESTful Library
-===============
+==========================
 
-The Python iLO RESTful library is the platform on which the HPE RESTful tool was built on. It's main purpose is to simplify  the inband and outband communication to the HPE RESTful API.The HPE RESTful API for iLO is a RESTful application programming interface for the management of iLO and iLO Chassis Manager based HPE servers. REST (Representational State Transfer) is a web based software architectural style consisting a set of constraints that focus on a system's resource. HPE REST library performs the basic HTTP operations GET, POST, PUT, PATCH and DELETE on resources using the HATEOS (Hypermedia as the Engine of Application) REST architecture. The API allows the clients to manage and interact with iLO through a fixed URL and several URIs. Go to the `API overview <wiki/API-Overview>`_ section for more details.
+The Python iLO RESTful library is the platform on which the HPE RESTful tool was built Its main purpose is to simplify the inband and outband communication to the HPE RESTful API. The HPE RESTful API for iLO is a RESTful application programming interface for the management of iLO and iLO Chassis Manager-based HPE servers. REST (Representational State Transfer) is a web-based software architectural style consisting of a set of constraints that focus on a system's resources. HPE REST library performs the basic HTTP operations GET, POST, PUT, PATCH, and DELETE on resources using the HATEOS (Hypermedia as the Engine of Application) REST architecture. The API allows the clients to manage and interact with iLO through a fixed URL and several URIs. Go to the `API overview <wiki/API-Overview>`_ section for more details.
 
 Documentation
 -------------
@@ -22,18 +22,14 @@ Documentation
 Mailing list
 -------------
 
-| Join the <Google groups link> to discuss and get support from the community and team. 
+Join the `Yammer group <https://web.yammer.com/main/groups/eyJfdHlwZSI6Ikdyb3VwIiwiaWQiOiI1ODI0NjA1In0/new>`_ to discuss and get support from the community and team. 
 
 Get in touch with the team
 --------------------------
 
 If you have further questions, please contact the team:
 
-* `Jack Garcia <http://github.com/LumbaJack>`_
-* `Matthew Kocurek <http://github.com/Yergidy>`_
-* `Prithvi Subrahmanya <http://github.com/PrithviBS>`_
-* `Tony Wang <http://github.com/injan0913>`_
-* `Willy Chen <http://github.com/catsass19>`_
+* `iLORest Support Team <iLORest_Support@groups.ext.hpe.com>`_
 
 Contributors
 -------------
